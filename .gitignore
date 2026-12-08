@@ -1,9 +1,37 @@
-venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
 .env
-documents/
+.env.*
+!.env.example
+
+# Generated vector database
 vector_db/
-.streamlit/
+
+# Uploaded documents
+documents/*
+!documents/.gitkeep
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Logs
+*.log
