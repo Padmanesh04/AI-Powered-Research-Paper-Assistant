@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is Artificial Intelligence?",
+    "expected_answer": "Artificial Intelligence is a field of computer science that focuses on building systems capable of performing tasks that normally require human intelligence.",
+    "expected_source": "research.pdf"
+  },
+  {
+    "question": "What is Machine Learning?",
+    "expected_answer": "Machine Learning is a subset of artificial intelligence that allows systems to learn patterns from data instead of being explicitly programmed for every task.",
+    "expected_source": "research.pdf"
+  },
+  {
+    "question": "What is Retrieval-Augmented Generation?",
+    "expected_answer": "Retrieval augmented generation combines a retriever with a large language model to answer questions grounded in the provided source documents.",
+    "expected_source": "research.pdf"
+  },
+  {
+    "question": "What is this sample document used for?",
+    "expected_answer": "This sample document is used to test the research paper assistant pipeline.",
+    "expected_source": "research.pdf"
+  }
+]
